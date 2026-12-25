@@ -1,70 +1,70 @@
 {
-  "collected_at": "2026-12-24T01:29:28.325053+00:00",
+  "collected_at": "2026-12-25T01:21:01.654952+00:00",
   "markets": {
     "S&P 500": {
-      "value": 7378.4399,
-      "prev": 7318.0698,
-      "date": "2026-12-23",
+      "value": 7430.9302,
+      "prev": 7378.4399,
+      "date": "2026-12-24",
       "source": "Yahoo Finance ^GSPC"
     },
     "Nikkei 225": {
-      "value": 60503.3594,
-      "prev": 61013.6016,
-      "date": "2026-12-24",
+      "value": 60475.2188,
+      "prev": 60196.6289,
+      "date": "2026-12-25",
       "source": "Yahoo Finance ^N225"
     },
     "USD/JPY": {
-      "value": 161.809,
-      "prev": 161.609,
-      "date": "2026-12-24",
+      "value": 161.925,
+      "prev": 161.809,
+      "date": "2026-12-25",
       "source": "Yahoo Finance JPY=X"
     },
     "BRL/JPY": {
-      "value": 28.628,
-      "prev": 28.549,
-      "date": "2026-12-24",
+      "value": 28.629,
+      "prev": 28.651,
+      "date": "2026-12-25",
       "source": "Yahoo Finance BRLJPY=X"
     },
     "USD/BRL": {
-      "value": 5.6582,
-      "prev": 5.6404,
-      "date": "2026-12-23",
+      "value": 5.642,
+      "prev": 5.6452,
+      "date": "2026-12-25",
       "source": "Yahoo Finance BRL=X"
     },
     "Ibovespa": {
-      "value": 166987.4375,
+      "value": 166987.0,
       "prev": 165945.0,
       "date": "2026-12-23",
       "source": "Yahoo Finance ^BVSP"
     },
     "VIX": {
-      "value": 15.68,
-      "prev": 17.35,
-      "date": "2026-12-23",
+      "value": 14.82,
+      "prev": 15.68,
+      "date": "2026-12-24",
       "source": "Yahoo Finance ^VIX"
     },
     "VIX 3M": {
-      "value": 19.16,
-      "prev": 20.13,
-      "date": "2026-12-23",
+      "value": 18.71,
+      "prev": 19.16,
+      "date": "2026-12-24",
       "source": "Yahoo Finance ^VIX3M"
     },
     "US 10Y": {
       "value": 5.028,
-      "prev": 5.011,
-      "date": "2026-12-23",
+      "prev": 5.028,
+      "date": "2026-12-24",
       "source": "Yahoo Finance ^TNX"
     },
     "WTI": {
-      "value": 81.3,
-      "prev": 84.34,
-      "date": "2026-12-23",
+      "value": 80.93,
+      "prev": 81.29,
+      "date": "2026-12-24",
       "source": "Yahoo Finance CL=F"
     },
     "US HY spread": {
-      "value": 3.58,
-      "prev": 3.57,
-      "date": "2026-12-22",
+      "value": 3.55,
+      "prev": 3.58,
+      "date": "2026-12-23",
       "source": "FRED BAMLH0A0HYM2"
     },
     "St. Louis stress index": {
@@ -75,331 +75,325 @@
     },
     "JGB 10Y": {
       "value": 2.774,
-      "prev": 2.754,
-      "date": "R8.12.23",
+      "prev": 2.774,
+      "date": "R8.12.24",
       "source": "Ministry of Finance jgbcm.csv"
     }
   },
   "headlines": {
     "Japan": [
       {
-        "title": "Yen watchers split on prospect for currency rebound in 2027",
-        "link": "https://www.japantimes.co.jp/business/2026/12/24/economy/yen-watchers-2027-prospect-split/",
-        "published": "2026-12-24T01:19:00+00:00",
+        "title": "LeBron James divests in youth league to preserve relationship with Nike",
+        "link": "https://www.japantimes.co.jp/sports/2026/12/25/basketball/nba/lebron-james-nike-deal/",
+        "published": "2026-12-25T01:04:00+00:00",
         "feed": "www.japantimes.co.jp"
       },
       {
-        "title": "生徒の暴力で複数教員が長期休養の京都市立中、問題ある生徒の出席停止検討 - 読売新聞",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvQjRLUkxacXBfVEdYc0ZTUy0wSHNYU3hvakdKNGNycFNTTEE2VEtEdzFzMHNLVHdEY0ZjM19FS09GNE9BTk1PR3REczU3S0t0N3RTTjZILUMyYlpELXl0ekJMdHBoZw?oc=5",
-        "published": "2026-12-24T01:16:42+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
-        "link": "https://www.japantimes.co.jp/news/2026/12/24/world/politics/israel-syria-dialogue-eisenkot-trump/",
-        "published": "2026-12-24T01:15:00+00:00",
+        "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
+        "link": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
+        "published": "2026-12-25T01:02:00+00:00",
         "feed": "www.japantimes.co.jp"
       },
       {
-        "title": "Finland shoots down suspect drone or missile in its airspace",
-        "link": "https://www.japantimes.co.jp/news/2026/12/24/world/finland-drone-missile-airspace/",
-        "published": "2026-12-24T01:02:00+00:00",
+        "title": "The brief, bright promise of Taisho Japan",
+        "link": "https://www.japantimes.co.jp/news/2026/12/25/japan/history/taisho-era-end-christmas-1926/",
+        "published": "2026-12-24T23:00:00+00:00",
         "feed": "www.japantimes.co.jp"
       },
       {
-        "title": "SpaceX acknowledges throttling Starlink over Ukrainian drone use",
-        "link": "https://www.japantimes.co.jp/business/2026/12/24/tech/spacex-starlink-ukraine-drone/",
-        "published": "2026-12-24T00:57:00+00:00",
+        "title": "Toyota car sales fall for tenth month as China slump worsens",
+        "link": "https://www.japantimes.co.jp/business/2026/12/24/toyota-sales-fall-tenth-month/",
+        "published": "2026-12-24T11:49:00+00:00",
         "feed": "www.japantimes.co.jp"
       },
       {
-        "title": "Tiger Woods to use money list exemption to play more events on PGA Tour in 2027",
-        "link": "https://www.japantimes.co.jp/sports/2026/12/24/more-sports/tiger-woods-money-list-exemption/",
-        "published": "2026-12-24T00:55:00+00:00",
+        "title": "Recovery work continues after train derailment in Tokyo",
+        "link": "https://www.japantimes.co.jp/news/2026/12/24/japan/recovery-work-train-derailment-tokyo/",
+        "published": "2026-12-24T11:13:00+00:00",
         "feed": "www.japantimes.co.jp"
       },
       {
-        "title": "Rob Manfred tells Congress tells MLB has operated at loss for past 7 seasons",
-        "link": "https://www.japantimes.co.jp/sports/2026/12/24/baseball/manfred-mlb-operating-loss/",
-        "published": "2026-12-24T00:32:00+00:00",
+        "title": "Japan’s labor productivity ranked at record low, below South Korea and Poland",
+        "link": "https://www.japantimes.co.jp/business/2026/12/24/economy/japan-labor-productivity/",
+        "published": "2026-12-24T08:36:00+00:00",
         "feed": "www.japantimes.co.jp"
       },
       {
-        "title": "ミヤマクワガタ352日生存 日本新 - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oN0hRTWNEcDA5S1dTZU94eENXTjVnRlJNWEVsVXM0a1d0WFFUYnJubklrV0tJNldMSENEMHdHZ2Z6WmxjTmpLTVZsZzF4S2Zm?oc=5",
-        "published": "2026-12-23T23:37:16+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "積極財政姿勢は結局修正されず：国債発行39.5兆円でも財政の信認は得られない（NRI研究員の時事解説） - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xOUgxRTFwODVjaURRT3E5UG4wVHQtb0lNX29lb19Qc25NVHAwWjI3Nkl4MlNzSGZVbGdkY2RiQm9VSEQ4dzFLb0ZFTEJ5Sm9IekNwaDJWck5TYUtoNjRXN1k0ZURzQzZGUzUxWWZzcWlQR1BPTDVxNGcyclBFMlU?oc=5",
-        "published": "2026-12-23T23:08:49+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "NY株ハイライト 株価復調でも消えぬ警戒 投資家は「現金確保」か - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EVXQwa1RXbzlVS0VHaFZmUEMtX1lzaTlyeEIyNTBXaC1NaVB0bTZUTmJIMWk0Q25RcTFEMDAtT3pKT0tVU2tubUd2WFc1MUpBVmtCRFotYUZvZFFGbEIwOUVmYlBwRGJKa1hPNQ?oc=5",
-        "published": "2026-12-23T23:04:45+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "２４日の株式相場見通し＝反発か、米中貿易休戦の期限延長でリスクオン - 株探",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85LUxJdDBDYkt0TG1LM0Z0dGVBSFhoYkhrS2VaQi1DWU5RRVhacUhCQ1ZrZGU3aXVlOWV0TUttNmdOVkVZbTVLOUg0eThNWXItcEIwbGNXOGVCdWUxNkRydA?oc=5",
-        "published": "2026-12-23T23:00:00+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "沖縄で180万人にPFAS汚染のおそれ 米軍嘉手納基地の泡消火剤が原因か アメリカ・NYタイムズ - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFcnRqX1I3aVhVaTdMdGVuRG4zT1d3S0RQeURVLURSc0laMU1faXJlc3ppb3ZzVEF6RGFUMmhuVzJlTU1VTkRFa0ZtVm56M20zb3dJaDI1blh2Vi1VWTZvSWpyTGRWTmJVa0dyX1RvdlNpY080blBVOEFwWTZtQWM?oc=5",
-        "published": "2026-12-23T22:57:42+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "GMO「お名前.com」で再び不正アクセス 認証情報流出の恐れ、一部パスワードを無効化 - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JTXBLOWRvdVVHOFV2QU9ESkdFdXlwYWlVRktBLVVoZDJxbl9uMVkxWDhvbDQtT3hIbzZ5Y05fa3FveWtBX3owb013MGswNkJZc0RncWp0dnRucXpjaU9TVFl1MmVVQ3pIZUtYTkY2akRWZzdndk13c1FpQlQ2ZUk?oc=5",
-        "published": "2026-12-23T22:47:00+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "今日の株価材料（新聞など、24日）日産自がトヨタとエンジン提携交渉 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oMVZEQzcxbWF0SklyVzFzaEcxRjNQUGtpRmdEaHZPaGNBM05aTC1wVVJYcG02dWJEdlgxc0wzNnhEc2s1T1hNRjVyWDNJa05GM29JRlYxcUJQd3BLMENycUFseFFCX0xCaEdVeA?oc=5",
-        "published": "2026-12-23T22:34:06+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say",
-        "link": "https://www.japantimes.co.jp/business/2026/12/24/tech/china-rare-earth-us-chip-bill/",
-        "published": "2026-12-23T22:19:00+00:00",
+        "title": "Japan to launch sex offense check system for people working with children",
+        "link": "https://www.japantimes.co.jp/news/2026/12/24/japan/crime-legal/japan-dbs-launch/",
+        "published": "2026-12-24T07:55:00+00:00",
         "feed": "www.japantimes.co.jp"
       },
       {
-        "title": "晴れるところが多く大掃除日和 夜のクリスマスイブのお出かけは暖かい服装で 週末は大雪のおそれ - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHdVExQ0RkSGZsckUzWF9ua1puZV93ZHYxakRjNWh2X29MMjhTdWR3aEo4djZHOUNkZzg4a181ZzQwVnRnZ2NkZjJzV3hhWUxRTEx4Vk5rWktPT3pwMVZWcVVOZEQ3bFNUNGpZRldia251ZjNrQU8wQmZoa3RqZlk?oc=5",
-        "published": "2026-12-23T21:45:36+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "NY株反発、325ドル高 5万ドル回復、半導体株に買い（時事通信） - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54NVoteW83MUhjeW15ZjdDY05FRHVDMTl0WG5jME1hZXpHRFFkdWZXVlpwRkhrdkx0Y2Z5VEtEbk9PT01vS1lnN0t5cjlRdERURU9SdUcxUEs5YkFRT0lRQkMyT2UtdmpERHBtb000UGhNNFg5cXNQSUo0bmNoWVU?oc=5",
-        "published": "2026-12-23T21:35:31+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "米中、貿易休戦を半年延長（時事通信） - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EcExCbDU0SjVHUHBid1hmMmFUWUY2M0ZXUzBOTVJhX0JWOUVsM3JHTUdsSGJSQzJkYU9rejVfOF9LSUdzNDh1RklxdWMwcFljbUxJRG5YSlB6UXZOdmhzQkZ6N3MyeTZmOTZydC05N3RfcTlIYmN1Z2ppbUpzTWc?oc=5",
-        "published": "2026-12-23T21:31:13+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "「もやし以外の野菜は運…」 生活保護受給者、物価高で窮状訴え - 毎日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZSnVXaG9tTHM2OVBibGtsa2hPRkxOM2tMekxudHFFZ0w2S1AyNVFtd2VqVXVqV3pLRmo1U2NTRklVOW9rNW56VUQ1TkNNN0F0R0d0UFQyZ3VNbXBHOXpDX3NJTS1kYzV0?oc=5",
-        "published": "2026-12-23T21:30:00+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "日経平均先物、大取の夜間取引で上昇 820円高の6万1050円 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wMWQ2a0tTbUk5TlNhTEJzaGtWYXBKSG1admlEX19tOWFSQ0dQQmF1aDNadWhzZHhwazNUUWVxR0U2OE1uNEpoOFhrU2lqTkJSY0JXdTRvUjZaZ2pUWEk5TXcwOXp0OV93MUlKMw?oc=5",
-        "published": "2026-12-23T21:13:37+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "【独自】ハワイゴルフ公費払いか 蔵内氏らプレー、業者「環境調査費」名目請求 福岡県議会の海外活動 - 西日本新聞me",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CVGRLWm1YNl94OUd3TV9kTjJhWlRKYUl6YURKU3dxTGw3RS15NEVoLV9GazZpcFRLWTdSeTVFUHI5V2VBSWowcVdETkNoS1BlQ1pCSHFB?oc=5",
-        "published": "2026-12-23T21:00:00+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "スペースX株が一時6.3%高 スターシップの完全回収に市場が高評価 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9leEdOYUVhWGc0NW8zWmpFc0pyY2R4UmZETUNBMHhCMkY0elJ3NzY2NHJwbF9wSFF0S0FGU1d2Wmhadkd3WGQ2Z2lXTmh0SG5HR1FCNktFTmI1bUYwaERNTmExM0pZclBlUEI0dA?oc=5",
-        "published": "2026-12-23T20:53:19+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "NY商品、原油反落 中東情勢悪化の懸念が後退 金反発 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aeTR2MkJpcVJiX2ctMFppVnUzQ3RkbnlwNURpX1RkLUpjUkhYVkx4RUxqOFMwdU1nZEJYZ2ZnNEl4cWJXS0lORnBUVmZGd1ZLWW5YMWhuMU1SWVZmMGpmRUtDSE1wdXYyUkJKQw?oc=5",
-        "published": "2026-12-23T20:39:48+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "「コカイン逮捕でピースサイン」被告宅に1億円の現ナマ 警察は見逃すも国税当局が目をつけた！（写真2） - デイリー新潮",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01Si1rYXlXMDQwWW9MRnpDVUZvNjEzN3IzcGVvV09pR2h3d1ZxRlR5QnozQ0FyUklOTC1pcjNPV2RiRTNBVk5JOUlsTkp6UGJyeFcySDF1ZW1TUC1EZkxLVXhvaWpYZEJZeHc?oc=5",
-        "published": "2026-12-23T20:13:59+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "名古屋で現金約1億2000万円強奪か 催涙スプレーかけられ男性けが 前日にも類似事件（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0aUlIVXdmWTlsR3Y5dXAwRGc1LWMtY05Xal9zOUhkNnJNZnFvMWhfcmxkQzFVTDBDV1FEbFhvLUNMUHFkM2k2Qm9qdHI3SFV2a0ZLRkdPejRsRWxrRi1YS2Y0WW11OVBzdzFIVlNNV00wUjlUQjRmNXRVdXZxc00?oc=5",
-        "published": "2026-12-23T20:06:26+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "成長産業の集積で地方活性化、「地域未来戦略」特別枠に５年間で５兆円超 - 読売新聞",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pZjNGSzUxXzNpT1hkXzVJLUo2VXpRdFFnN1BMUzNzX3JCNHVBSEQtb2tRTExvalRhSF9lX3ZSYjVJdWVTUXhlUE5iQjRkLWRNRDBLLTJDMkh0a2hrTzVYLU9pVXprQQ?oc=5",
-        "published": "2026-12-23T20:00:00+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "輪島朝市の露店は市外者に開放、和倉温泉・加賀屋はダウンサイズで高級化…復興のカギ握る観光の顔 - 読売新聞",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WUHNPLTd2SG5zdUVNVmZJUzNhR0x5WU9NelBfNWhFeFh0cFEtc1lVbFE2Yks1YzFTdWdwbnNMVnJrVHozV0FLbkxSa2w0cTRaVFNIc294a0FRUks1YXQ4UVdyNXYwdw?oc=5",
-        "published": "2026-12-23T20:00:00+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "ＪＴ連合、英インペリアル・ブランズに５回目の買収提案…拒否されるたび金額引き上げたが「今回が最終」 - 読売新聞",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JUFZMQ0VMMjBzSkxxZm9GRDdRRzMzOE5EQXlCSDBjbGlkbmRaX1VMZi1iT1F0X09kaDMwa2dGWHNCSGVqRmdHYi03QURES1ZhYWdDeVFxNVI1ZVMzU0luVFNVU3c?oc=5",
-        "published": "2026-12-23T15:41:00+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "【ＮＹ為替オープニング】米コアPCE受け来年の利上げを市場は確実視、ドル反発 - ザイFX！",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SQlplZmdrX0Y3c2hUbzk1RlhlbFRUckdnMTlZNWRtSVNKQVg0NEdVSWVVQ216cFJNSEE1OEczNEJMNFEweFZLQzlCbVNoWllEbUE?oc=5",
-        "published": "2026-12-23T15:34:00+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "栃木・上三川町強盗殺人事件で主導役の男に懸賞金800万円 新たに男の音声や似顔絵を公開 - FNNプライムオンライン",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GNTJYcHZiak01SUlNaHYzdlFLaU9LNmY1MW1FQ2VuNHdNTkM5dFJQbkZ4TVpXaks5WHhRYzZMel9Mck9QbnFUeWstQ1U5QQ?oc=5",
-        "published": "2026-12-23T15:00:00+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "［新潟県の天気・気象情報］26～27日ごろにかけ北陸地方で警報級大雪の恐れ 新潟地方気象台が注意呼びかけ - 新潟日報",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80UXVZbGtnMWx6REtLTVM5Q2lqbTBPMEZkekR0d2VGaUtNQ1lyMm1pdTVYYi1pUENPNGVmbWtGeFY1V0hDb1I5c2tDREN6QnkwVDg4V3RoVGZSTUFNd2c?oc=5",
-        "published": "2026-12-23T14:50:00+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "テレビ岩手、岩手めんこいテレビ経営統合へ 持ち株会社傘下に2テレビ局 - 岩手日報",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Xd1FObzNURzlFT0pETUtYZkpYMnNEd01lbWFsS1lKV2Z0MEZtb2dyZ0k3TjZ3SzVGUzRhVDVLU0J3VlRWODJTRW5pSEtMeVNVdWE2SjY2a20wTG05YlJKVklB?oc=5",
-        "published": "2026-12-23T14:06:06+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "【速報】大阪・守口市長への辞職勧告決議を可決 - 47NEWS",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFMUJjbnFYUUVkX3huUkpGSHN1Sk9fZzJENWpONkJSVk00ZTR6eU5XeDBLMWtBQnJjTVo3eFNwUFczR2txTm5aeFJKNA?oc=5",
-        "published": "2026-12-23T13:52:02+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "【速報】同志社、教育の中立性検証案を遺族に提示 - 47NEWS",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xdnlfNGFvSnZKYTR6YUlfUXZmb3c1S1Z5UGlmNjhZYlpUVVlUWjg3a1BydVJnclhIaTlfR3dLeVIzNU5hRDJ1aVg0UQ?oc=5",
-        "published": "2026-12-23T13:18:20+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "アメリカのグラス駐日大使「日本は侵略を抑止し、この極めて重要な地域の安定を守る中核を担う決意示した」…安保３文書の改定で寄稿 - 読売新聞",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zMlB3YjV6WWY5YTlneTZNUUZjRlR2QkNiVDNKeUtkekJ3U05ZVG1OQklXYzhHbGUyNTdueEUtWm5pRWlIR19iWllsS1Zzd3RsRDBlXzB1dGhQbEpqbUNPcV9B?oc=5",
-        "published": "2026-12-23T13:11:00+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "沖縄女児集団暴行後に来日のペリー国防長官「地位協定の文言の検討はパンドラの箱を開けるようなもの」…外交文書で判明 - 読売新聞",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QT2lWV2RxMVBvZ25LM1dxX0hObXZ1UVRsdkVkOFpqbmxoYnpNdEFCYnF3MlF4VzhMOEdCTmtoYzR3RUplZkFxUEJLUGpSYThZMlFoYW42QmZpVXUwZFlwMnU3REN6dw?oc=5",
-        "published": "2026-12-23T12:49:00+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "所得に応じた支援金 来年度は最大2万7000円支給へ - NHKニュース",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CTllqd0owcGhXUF9jSHk0YUYtblZ4eWQ1OHVyUTAwaXA0N3pvWEtkTE1DRlFUUEwyLVZqUy1hQVVrcUk0cWhGV3JWTER5X0owX1RKWEFMYjVvTUFhQkt3?oc=5",
-        "published": "2026-12-23T12:44:50+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "京成押上線、きょう以降も押上―青砥で当面見合わせ…トンネル内の枕木に脱線痕 - 読売新聞",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtclI1dDdiZ3FQSmpsWlc2ZkRYVGlKWVdsa0p2cWJkbEoxV2tOajhGTDlFX0dicXFKNUdOWXdtQWtIcms3MGRCT1NONy12TFFUSG1KNlNMcTVYdGQzSndtM1k5QnZDSDRNaDVvX0lUZ21zdw?oc=5",
-        "published": "2026-12-23T12:16:00+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "立山町長の発言をパワハラと認定 未徴収分を徴収すべきと進言した町職員に「5年の時効になるまで黙っているしかない」「 行きたければ行けよ、できんかろう」 自らの給料80％減額条例案を可決（FNNプライムオンライン） - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGbUNuR050VVEtazdWbTRiLTR6Q1BlLXNHeDZzTzJQM1BQQ0Q5QXJlRU95Nzd6UG12X0Q1djZMaGN4UWxNUERtYkFVU2stRnp4SUZyY1JqVnp0aEItZTlYenpncUlBc2lOSjFOaEJHdmU1V0RKcTdyMHp0ODZlQjQ?oc=5",
-        "published": "2026-12-23T12:15:38+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "JR西日本が2028年3月に運賃値上げへ 北陸新幹線・金沢-東京間は1万5060円に | 石川県のニュース｜MRO北陸放送 - TBS NEWS DIG",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1maE95LXpTeEhNclpGR1czV1pKUU1uWXNkLXViYlZlbUI0Sms2T0hUQVFwMDYwVVlKVzB4U2NHOVY1VGt1SlZwQWhyV2kwd3lBUmtJaDh5MVVqZw?oc=5",
-        "published": "2026-12-23T12:00:00+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "日本版DOGE、基金3.5兆円を国庫返納へ 首相「過去に例を見ない規模に」 - 産経ニュース",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVHp6MUhRdXRFVU1PQXZXM2JLWDhCS2tzdTNTTF9LUjlCbjhHeVQ3Q1hMTXF3ampKUTJDa2FNb3I3RkFIem40bllDSTgyamVPanAwX2xXcE9obzZuRU9lR21CZm5Wck5Sckg3ZmhjMGJsRHhrc0w0QXJvakIwbFVobThYMXpTNUVLeXphTw?oc=5",
-        "published": "2026-12-23T11:54:40+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "Hong Kong democracy activist Jimmy Lai hospitalized, FT says",
-        "link": "https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/jimmy-lai-hospital-hong-kong/",
-        "published": "2026-12-23T11:25:00+00:00",
+        "title": "2027: The year of unfinished wars?",
+        "link": "https://www.japantimes.co.jp/news/2026/12/24/world/2027-year-unfinished-wars/",
+        "published": "2026-12-24T07:37:00+00:00",
         "feed": "www.japantimes.co.jp"
       },
       {
-        "title": "Japan’s Antarctic research vessel berths off Showa Station",
-        "link": "https://www.japantimes.co.jp/news/2026/12/23/japan/showa-station-antarctic-research-vessel/",
-        "published": "2026-12-23T10:29:00+00:00",
+        "title": "Ex-GSDF officer gets 18-month suspended sentence over Chinese Embassy incident",
+        "link": "https://www.japantimes.co.jp/news/2026/12/24/japan/crime-legal/chinese-embassy-ruling/",
+        "published": "2026-12-24T07:26:00+00:00",
         "feed": "www.japantimes.co.jp"
       },
       {
-        "title": "Japanese Red Cross marks 100 years of lifesaving training",
-        "link": "https://www.japantimes.co.jp/news/2026/12/23/japan/japanese-red-cross-100-years/",
-        "published": "2026-12-23T10:20:00+00:00",
+        "title": "1.8 million in Okinawa likely affected by PFAS-polluted water, report finds",
+        "link": "https://www.japantimes.co.jp/news/2026/12/24/japan/us-pfas-polluted-water-okinawa/",
+        "published": "2026-12-24T06:37:00+00:00",
         "feed": "www.japantimes.co.jp"
       },
       {
-        "title": "サンタクロースは今どこ？Flightradar24・NORADで世界一周を追いかけよう！ - FlyTeam",
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWb29mVWJlS3lZN05QTFg0NEw0WFBlbk5qUk1PZThHWV9uVFZfam9FaG9lbXV3NEF4SGhiczh6NVVZY0Z6S0VlaVY4SHcxRkU?oc=5",
-        "published": "2026-12-23T09:42:00+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "村山元首相、慎重論押し切り盧溝橋訪問強行 保守層は「謝罪外交」懸念 - 産経ニュース",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zSFdKWXVTVnhpYWJEaFpWWVFoZUx5SEVjc0VwS1lTTWJLODkyenBaQ2ZYRHV5UTJ5RTBRbVROeHoyTnY5QVJidml6cnpicFJBVzFxTVdJakhBaHR5bmdSQUU4QzJVTkNsU2prb3duUWI2MFp1enc?oc=5",
-        "published": "2026-12-23T09:38:06+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "古いiPhoneで銀行アプリが使えなくなる――三井住友、みずほ、三菱UFJなどが相次いで“iOS 18未満”を切り捨てる理由（1/3 ページ） - ITmedia Mobile - ITmedia",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuMXRqS1htTzNjVlVodzhqa1hZbFJUazRzUlpLR0JjY3Z5Z2s1ZmhkWXo1cFFoTnJlU2tOcVpOcWViNXhvWW9QalE5ellsVWZlaGliWkF1dWtpTndrUHZjdk5Sa2Jna3VrTzJFNWR2UdIBaEFVX3lxTE5KMFhGMDM1cGhYUDRUVlBzdGUtTmFaRllqT1hTa0tZSGM5ZDYybFc2eFF3ZHlJakdRVVNKTlJlMHlGLXVuWllfR0tsVkJmMEt0WlRfYWdyVEtpV2hacjZ2QlFpYUZvdl9Q?oc=5",
-        "published": "2026-12-23T09:22:00+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "中国、レアアース規制強化検討 米半導体規制に報復 - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYW1ncVFmMlBKTGgxal84TkM3U1dDdFJFMlRObkp4QmxmclBlU2pINGJ3bTlFRU4yWDFOd04tUUtHc21lWEJkdTI3dlJoT3JYTFd6ejBSTHc5dVVoVFRwbkFoOTdjYVZWVUpvekNsUWJ1azlsQ2RMcWNqOS1DLU42cmdwUQ?oc=5",
-        "published": "2026-12-23T09:17:30+00:00",
-        "feed": "news.google.com"
-      },
-      {
-        "title": "Thailand’s Gen Z led a protest wave. Then the streets went quiet.",
-        "link": "https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/politics/thailand-gen-z-protest/",
-        "published": "2026-12-23T09:06:00+00:00",
+        "title": "Kim’s arms pipeline to Putin dries up as Ukraine war shifts",
+        "link": "https://www.japantimes.co.jp/news/2026/12/24/asia-pacific/politics/kim-arms-pipeline-putin/",
+        "published": "2026-12-24T05:56:00+00:00",
         "feed": "www.japantimes.co.jp"
       },
       {
-        "title": "【独自】松井市長が立候補断念へ 2027年4月の広島市長選 - 中国新聞デジタル",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RY1c2M1htRzhRbjVPVnJwZlJWSy0ydGl0T2w5azFHZl9pQkJ2RFE1YzhpMW1CR0tmb2FRSTV4SjNBcU8xWk9sSUJpVXV6ZVFfMkFoY1NkZUdtdw?oc=5",
-        "published": "2026-12-23T09:01:00+00:00",
-        "feed": "news.google.com"
+        "title": "The Bank of Japan is now among the ranks of the normies",
+        "link": "https://www.japantimes.co.jp/commentary/2026/12/24/japan/boj-joins-normies/",
+        "published": "2026-12-24T04:17:00+00:00",
+        "feed": "www.japantimes.co.jp"
+      },
+      {
+        "title": "Takaichi critical of delay in defense ministry report of GSDF officer’s death",
+        "link": "https://www.japantimes.co.jp/news/2026/12/24/japan/politics/takaichi-raps-late-gsdf-death-report/",
+        "published": "2026-12-24T03:50:00+00:00",
+        "feed": "www.japantimes.co.jp"
+      },
+      {
+        "title": "Improper police use of expired driver’s licenses found in 33 prefectures",
+        "link": "https://www.japantimes.co.jp/news/2026/12/24/japan/society/japan-police-improper-drivers-license-use/",
+        "published": "2026-12-24T03:38:00+00:00",
+        "feed": "www.japantimes.co.jp"
+      },
+      {
+        "title": "Japan moves to curb shareholder rights amid activist concerns",
+        "link": "https://www.japantimes.co.jp/business/2026/12/24/japan-shareholder-rights-curb/",
+        "published": "2026-12-24T03:21:00+00:00",
+        "feed": "www.japantimes.co.jp"
+      },
+      {
+        "title": "Cuba’s limited military still likely to resist in the event of a U.S. invasion",
+        "link": "https://www.japantimes.co.jp/news/2026/12/24/world/society/trump-invade-cuba-military/",
+        "published": "2026-12-24T03:11:00+00:00",
+        "feed": "www.japantimes.co.jp"
+      },
+      {
+        "title": "Rushed bid and power struggles hinder France’s preparation for 2030 Winter Games",
+        "link": "https://www.japantimes.co.jp/olympics/2026/12/24/2030-olympics-bid-issues/",
+        "published": "2026-12-24T03:01:00+00:00",
+        "feed": "www.japantimes.co.jp"
+      },
+      {
+        "title": "Hong Kong democracy activists get top court approval to appeal convictions",
+        "link": "https://www.japantimes.co.jp/news/2026/12/24/asia-pacific/politics/hong-kong-democracy-activists-appeal/",
+        "published": "2026-12-24T02:56:00+00:00",
+        "feed": "www.japantimes.co.jp"
+      },
+      {
+        "title": "Deadly blast in Serbia casts light on suspected Russian sabotage efforts",
+        "link": "https://www.japantimes.co.jp/news/2026/12/24/world/politics/deadly-blast-serbia-russia/",
+        "published": "2026-12-24T02:39:00+00:00",
+        "feed": "www.japantimes.co.jp"
+      },
+      {
+        "title": "Seven & I scoping out multiple U.S. acquisition targets, CEO says",
+        "link": "https://www.japantimes.co.jp/business/2026/12/24/companies/seven-i-ceo-us-acquisition/",
+        "published": "2026-12-24T02:32:00+00:00",
+        "feed": "www.japantimes.co.jp"
+      },
+      {
+        "title": "China party expels former Chongqing mayor, citing graft and ‘political’ books",
+        "link": "https://www.japantimes.co.jp/news/2026/12/24/asia-pacific/politics/china-chongqing-mayor-corruption/",
+        "published": "2026-12-24T02:24:00+00:00",
+        "feed": "www.japantimes.co.jp"
+      },
+      {
+        "title": "Rams and Seahawks eye playoffs in crucial Christmas Day showdown",
+        "link": "https://www.japantimes.co.jp/sports/2026/12/24/more-sports/seahawks-rams-christmas-day/",
+        "published": "2026-12-24T02:23:00+00:00",
+        "feed": "www.japantimes.co.jp"
+      },
+      {
+        "title": "What are you doing for New Year’s? We have a few ideas.",
+        "link": "https://www.japantimes.co.jp/culture/2026/12/24/new-years-eve-events-tokyo-the-filter/",
+        "published": "2026-12-24T02:20:00+00:00",
+        "feed": "www.japantimes.co.jp"
+      },
+      {
+        "title": "Meta smart glasses may face Dutch ban amid privacy backlash",
+        "link": "https://www.japantimes.co.jp/business/2026/12/24/tech/meta-glasses-dutch-ban-privacy/",
+        "published": "2026-12-24T02:14:00+00:00",
+        "feed": "www.japantimes.co.jp"
+      },
+      {
+        "title": "Challenging road lies ahead for Japan’s new ambassador to Russia",
+        "link": "https://www.japantimes.co.jp/news/2026/12/24/japan/politics/new-japan-ambassador-russia/",
+        "published": "2026-12-24T02:11:00+00:00",
+        "feed": "www.japantimes.co.jp"
+      },
+      {
+        "title": "Toyota and Nissan set to begin hybrid system supply talks",
+        "link": "https://www.japantimes.co.jp/business/2026/12/24/companies/toyota-nissan-tieup-talks/",
+        "published": "2026-12-24T01:58:00+00:00",
+        "feed": "www.japantimes.co.jp"
+      },
+      {
+        "title": "Takaichi’s record budget allays bond fears while risks remain",
+        "link": "https://www.japantimes.co.jp/business/2026/12/24/takaichi-fiscal-health-investors/",
+        "published": "2026-12-24T01:34:00+00:00",
+        "feed": "www.japantimes.co.jp"
+      },
+      {
+        "title": "U.S. and China agree to extend trade truce by another six months",
+        "link": "https://www.japantimes.co.jp/business/2026/12/24/us-china-trade-truce-six-months/",
+        "published": "2026-12-24T01:31:00+00:00",
+        "feed": "www.japantimes.co.jp"
+      },
+      {
+        "title": "The future of the AI race is far from written",
+        "link": "https://www.japantimes.co.jp/commentary/2026/12/24/world/ai-race-future/",
+        "published": "2026-12-24T01:29:00+00:00",
+        "feed": "www.japantimes.co.jp"
+      },
+      {
+        "title": "Is Democratic socialism ‘un-American’? Not by a long shot.",
+        "link": "https://www.japantimes.co.jp/commentary/2026/12/24/world/american-democratic-socialism/",
+        "published": "2026-12-24T01:25:00+00:00",
+        "feed": "www.japantimes.co.jp"
       }
     ],
     "International": [
       {
-        "title": "US-China trade truce extended by six months",
+        "title": "Australian mainland set for first white Christmas in 20 years",
+        "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T23:45:25+00:00",
+        "feed": "feeds.bbci.co.uk"
+      },
+      {
+        "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+        "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T23:14:29+00:00",
+        "feed": "feeds.bbci.co.uk"
+      },
+      {
+        "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+        "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T22:55:49+00:00",
+        "feed": "feeds.bbci.co.uk"
+      },
+      {
+        "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+        "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T20:56:02+00:00",
+        "feed": "feeds.bbci.co.uk"
+      },
+      {
+        "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+        "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T20:54:43+00:00",
+        "feed": "feeds.bbci.co.uk"
+      },
+      {
+        "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+        "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T19:53:56+00:00",
+        "feed": "feeds.bbci.co.uk"
+      },
+      {
+        "title": "Why talk of US military action against Cuba is growing",
+        "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T19:30:36+00:00",
+        "feed": "feeds.bbci.co.uk"
+      },
+      {
+        "title": "Demand for cash jumps in Canada after cyber-attack warning",
+        "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T19:16:27+00:00",
+        "feed": "feeds.bbci.co.uk"
+      },
+      {
+        "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+        "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T17:33:06+00:00",
+        "feed": "feeds.bbci.co.uk"
+      },
+      {
+        "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+        "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T17:14:35+00:00",
+        "feed": "feeds.bbci.co.uk"
+      },
+      {
+        "title": "Belgium's king uses Christmas message to call for end to political crisis",
+        "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T16:58:08+00:00",
+        "feed": "feeds.bbci.co.uk"
+      },
+      {
+        "title": "Sale of Meta smart glasses banned in Netherlands",
+        "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T16:40:54+00:00",
+        "feed": "feeds.bbci.co.uk"
+      },
+      {
+        "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+        "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T15:31:12+00:00",
+        "feed": "feeds.bbci.co.uk"
+      },
+      {
+        "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+        "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T15:28:06+00:00",
+        "feed": "feeds.bbci.co.uk"
+      },
+      {
+        "title": "US and China agree to extend trade truce by six months",
         "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-24T00:39:29+00:00",
+        "published": "2026-12-24T14:25:11+00:00",
         "feed": "feeds.bbci.co.uk"
       },
       {
-        "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-        "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-23T23:54:02+00:00",
+        "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+        "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T14:22:48+00:00",
         "feed": "feeds.bbci.co.uk"
       },
       {
-        "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-        "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-23T23:35:36+00:00",
+        "title": "Giant airship company goes into administration",
+        "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T13:34:28+00:00",
+        "feed": "feeds.bbci.co.uk"
+      },
+      {
+        "title": "Peru landslide death toll jumps as rescue efforts continue",
+        "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T13:07:54+00:00",
+        "feed": "feeds.bbci.co.uk"
+      },
+      {
+        "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+        "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T12:46:02+00:00",
+        "feed": "feeds.bbci.co.uk"
+      },
+      {
+        "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+        "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T12:35:23+00:00",
+        "feed": "feeds.bbci.co.uk"
+      },
+      {
+        "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+        "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T04:06:39+00:00",
+        "feed": "feeds.bbci.co.uk"
+      },
+      {
+        "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+        "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-24T03:20:17+00:00",
         "feed": "feeds.bbci.co.uk"
       },
       {
@@ -409,51 +403,15 @@
         "feed": "feeds.bbci.co.uk"
       },
       {
-        "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-        "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-23T23:00:48+00:00",
-        "feed": "feeds.bbci.co.uk"
-      },
-      {
         "title": "The doctor taking on India's healthcare giants to save children",
         "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-23T22:54:43+00:00",
         "feed": "feeds.bbci.co.uk"
       },
       {
-        "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+        "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
         "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-23T19:55:03+00:00",
-        "feed": "feeds.bbci.co.uk"
-      },
-      {
-        "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-        "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-23T18:43:15+00:00",
-        "feed": "feeds.bbci.co.uk"
-      },
-      {
-        "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-        "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-23T16:56:28+00:00",
-        "feed": "feeds.bbci.co.uk"
-      },
-      {
-        "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-        "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-23T16:54:36+00:00",
-        "feed": "feeds.bbci.co.uk"
-      },
-      {
-        "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-        "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-23T16:02:19+00:00",
-        "feed": "feeds.bbci.co.uk"
-      },
-      {
-        "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-        "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-23T15:26:37+00:00",
         "feed": "feeds.bbci.co.uk"
       },
       {
@@ -463,33 +421,9 @@
         "feed": "feeds.bbci.co.uk"
       },
       {
-        "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-        "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-23T14:08:12+00:00",
-        "feed": "feeds.bbci.co.uk"
-      },
-      {
         "title": "Anthropic's internal AI agents could cheat safety controls, report says",
         "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-23T12:36:17+00:00",
-        "feed": "feeds.bbci.co.uk"
-      },
-      {
-        "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-        "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-23T11:09:01+00:00",
-        "feed": "feeds.bbci.co.uk"
-      },
-      {
-        "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-        "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-23T10:54:54+00:00",
-        "feed": "feeds.bbci.co.uk"
-      },
-      {
-        "title": "Dozens killed in second deadly mudslide in Peru in a week",
-        "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-23T10:18:51+00:00",
         "feed": "feeds.bbci.co.uk"
       },
       {
@@ -499,27 +433,9 @@
         "feed": "feeds.bbci.co.uk"
       },
       {
-        "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-        "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-23T08:04:26+00:00",
-        "feed": "feeds.bbci.co.uk"
-      },
-      {
-        "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-        "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-23T08:03:46+00:00",
-        "feed": "feeds.bbci.co.uk"
-      },
-      {
         "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
         "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-23T03:03:02+00:00",
-        "feed": "feeds.bbci.co.uk"
-      },
-      {
-        "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-        "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-23T01:18:57+00:00",
         "feed": "feeds.bbci.co.uk"
       },
       {
@@ -529,39 +445,9 @@
         "feed": "feeds.bbci.co.uk"
       },
       {
-        "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-        "link": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-23T00:24:28+00:00",
-        "feed": "feeds.bbci.co.uk"
-      },
-      {
-        "title": "Somalia's national airline is back, but for how long can it stay airborne?",
-        "link": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-23T00:23:56+00:00",
-        "feed": "feeds.bbci.co.uk"
-      },
-      {
         "title": "Why TV prices are beating inflation",
         "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-23T00:01:37+00:00",
-        "feed": "feeds.bbci.co.uk"
-      },
-      {
-        "title": "Inside Trump's $25m deal to buy American Red Cross building",
-        "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-22T23:17:10+00:00",
-        "feed": "feeds.bbci.co.uk"
-      },
-      {
-        "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-        "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-22T22:17:03+00:00",
-        "feed": "feeds.bbci.co.uk"
-      },
-      {
-        "title": "SpaceX makes historic double catch of Starship rocket",
-        "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-22T20:13:34+00:00",
         "feed": "feeds.bbci.co.uk"
       },
       {
@@ -595,12 +481,6 @@
         "feed": "feeds.bbci.co.uk"
       },
       {
-        "title": "Inside the fight to stop Ebola spreading in DR Congo",
-        "link": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-22T07:35:32+00:00",
-        "feed": "feeds.bbci.co.uk"
-      },
-      {
         "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
         "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-22T07:28:17+00:00",
@@ -617,39 +497,297 @@
         "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-22T02:55:57+00:00",
         "feed": "feeds.bbci.co.uk"
-      },
-      {
-        "title": "'They could end up being your boss': The risks and rewards of workplace romances",
-        "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-22T00:01:13+00:00",
-        "feed": "feeds.bbci.co.uk"
-      },
-      {
-        "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-        "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-21T22:46:57+00:00",
-        "feed": "feeds.bbci.co.uk"
-      },
-      {
-        "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-        "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-21T20:46:23+00:00",
-        "feed": "feeds.bbci.co.uk"
-      },
-      {
-        "title": "South East Water shareholders exploring possible sale",
-        "link": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-21T10:50:14+00:00",
-        "feed": "feeds.bbci.co.uk"
-      },
-      {
-        "title": "Controversial park homes fee could be scrapped",
-        "link": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-21T05:59:06+00:00",
-        "feed": "feeds.bbci.co.uk"
       }
     ],
     "Brazil": [
+      {
+        "title": "Lula promete tarifa zero em 2027, diz que não deixará bets voltarem e admite alta do custo de vida",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-promete-tarifa-zero-em-2027-diz-que-nao-deixara-bets-voltarem-e-admite-alta-do-custo-de-vida.shtml",
+        "published": "2026-12-24T23:37:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Banco do Japão diz que demanda por IA pressiona inflação e pode influenciar altas de juros",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/banco-do-japao-diz-que-demanda-por-ia-pressiona-inflacao-e-pode-influenciar-altas-de-juros.shtml",
+        "published": "2026-12-24T22:45:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Seus investimentos superam a inflação, mas será que preservam seu poder de compra?",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/seus-investimentos-superam-a-inflacao-mas-sera-que-preservam-seu-poder-de-compra.shtml",
+        "published": "2026-12-24T21:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/divorcio-do-seculo-na-coreia-do-sul-chega-ao-fim-com-acordo-de-us-700-milhoes.shtml",
+        "published": "2026-12-24T21:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Um realismo esperançoso ou esperança realista para o Natal e 2027",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/um-realismo-esperancoso-ou-esperanca-realista-para-o-natal-e-2027.shtml",
+        "published": "2026-12-24T20:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Trump diz que vai sancionar restrições à exportação de chips para a China",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/trump-diz-que-sancionara-novas-restricoes-a-exportacao-de-chips.shtml",
+        "published": "2026-12-24T20:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "A inoportuna presença de Waters",
+        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/a-inoportuna-presenca-de-waters.shtml",
+        "published": "2026-12-24T20:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "OpenAI retomará uso de modelo de IA cujos agentes organizaram casamento virtual",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/openai-retomara-uso-de-modelo-de-ia-cujos-agentes-organizaram-casamento-virtual.shtml",
+        "published": "2026-12-24T19:45:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Presidente do TRF-1 manda soltar ex-assessor do STJ suspeito de venda de decisões",
+        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/presidente-do-trf-1-manda-soltar-ex-assessor-do-stj-suspeito-de-venda-de-decisoes.shtml",
+        "published": "2026-12-24T19:23:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Justiça holandesa manda suspender vendas de óculos inteligentes da Meta",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/justica-holandesa-manda-suspender-vendas-de-oculos-inteligentes-da-meta.shtml",
+        "published": "2026-12-24T18:59:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Petrobras diz que plataforma P-79 atingiu topo de produção em dois meses",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/petrobras-diz-que-plataforma-p-79-atingiu-topo-de-producao-em-dois-meses.shtml",
+        "published": "2026-12-24T18:29:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Bancos liberam consulta e pagamento do IPVA 2027 em São Paulo",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bancos-liberam-consulta-e-pagamento-do-ipva-2027-em-sao-paulo.shtml",
+        "published": "2026-12-24T18:24:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Mulheres empreendedoras ampliam presença nas faixas de maior renda, mas ganhando menos, diz Sebrae",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/mulheres-empreendedoras-ampliam-presenca-nas-faixas-de-maior-renda-mas-ganhando-menos-diz-sebrae.shtml",
+        "published": "2026-12-24T18:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Importação de pescados para o Natal sobe 55% no Porto de Santos",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/importacao-de-pescados-para-o-natal-sobe-55-no-porto-de-santos.shtml",
+        "published": "2026-12-24T18:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "PGR não quer Mendonça à frente do caso Master e faz apelo a Fachin",
+        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/pgr-pede-que-fachin-assuma-caso-master-ou-que-novo-sorteio-seja-feito.shtml",
+        "published": "2026-12-24T17:55:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Moraes reduz pena de condenado que fez live da sua cadeira no STF nos ataques de 8 de Janeiro",
+        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-reduz-pena-de-condenado-que-fez-live-da-sua-cadeira-no-stf-nos-ataqus-de-8-de-janeiro.shtml",
+        "published": "2026-12-24T17:01:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Azul dobra aposta no Carnaval de 2027",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/azul-dobra-aposta-no-carnaval-de-2027.shtml",
+        "published": "2026-12-24T17:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Conselho da Equatorial aprova investimento de R$ 3,2 bi do Itaú em subsidiária",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/conselho-da-equatorial-aprova-investimento-de-r-32-bi-do-itau-em-subsidiaria.shtml",
+        "published": "2026-12-24T16:06:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Contag defende ministra do Desenvolvimento Agrário e diz ser contra pasta ir para o MST",
+        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/contag-defende-ministra-do-desenvolvimento-agrario-e-diz-ser-contra-pasta-ir-para-o-mst.shtml",
+        "published": "2026-12-24T16:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Ajuste fiscal que faz o PIB crescer não é mito",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/braulio-borges/2026/12/ajuste-fiscal-que-faz-o-pib-crescer-nao-e-mito.shtml",
+        "published": "2026-12-24T15:46:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Banco português retoma serviços digitais após ciberataque que afetou 2,6 milhões",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/banco-portugues-retoma-servicos-digitais-apos-ciberataque-que-afetou-26-milhoes.shtml",
+        "published": "2026-12-24T15:38:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Juíza nega liminar pedida por vereador para suspender contratos do Réveillon na Paulista",
+        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/juiza-nega-liminar-pedida-por-vereador-para-suspender-contratos-do-reveillon-na-paulista.shtml",
+        "published": "2026-12-24T15:36:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Celina diz que BRB vai encolher R$ 20 bi após operação para salvar banco de rombo do Master",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/celina-diz-que-brb-vai-encolher-r-20-bi-apos-operacao-para-salvar-banco-de-rombo-do-master.shtml",
+        "published": "2026-12-24T15:18:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Custo de vida sobe 5,11% na Grande SP em 12 meses, diz FecomercioSP",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/custo-de-vida-sobe-511-na-grande-sp-em-12-meses-diz-fecomerciosp.shtml",
+        "published": "2026-12-24T15:11:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "CSN fecha acordo para vender siderúrgica alemã ao grupo espanhol Megasa",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/csn-fecha-acordo-para-vender-siderurgica-alema-ao-grupo-espanhol-megasa.shtml",
+        "published": "2026-12-24T15:08:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Um ano de promessas vazias do STF",
+        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/transparencia-publica/2026/12/um-ano-de-promessas-vazias-do-stf.shtml",
+        "published": "2026-12-24T15:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Justiça suspende instalação de antena que ameaça palmeira imperial em SP",
+        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/justica-suspende-instalacao-de-antena-que-ameaca-palmeira-imperial-em-sp.shtml",
+        "published": "2026-12-24T15:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Homens são dois terços dos nomes anunciados por Lula para o 1º escalão do novo mandato",
+        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/homens-sao-dois-tercos-dos-nomes-anunciados-por-lula-para-o-1o-escalao-do-novo-mandato.shtml",
+        "published": "2026-12-24T15:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Governo oficializa cobrança de imposto sobre exportação de petróleo por mais 60 dias",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-oficializa-cobranca-de-imposto-sobre-exportacao-de-petroleo-por-mais-60-dias.shtml",
+        "published": "2026-12-24T14:23:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "GCB estrutura CRI de até R$ 33,5 mi para empreendimento em polo do agro em MT",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/gcb-estrutura-cri-de-ate-r-335-mi-para-empreendimento-em-polo-do-agro-em-mt.shtml",
+        "published": "2026-12-24T14:23:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "PT e DF revisam planos de segurança para posse de Lula após ameaça de atentado",
+        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/pt-e-df-revisam-planos-de-seguranca-para-posse-de-lula-apos-ameaca-de-atentado.shtml",
+        "published": "2026-12-24T14:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Apple diz ter corrigido falha de segurança no iOS que poderia causar 'ataque sofisticado'",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/apple-diz-ter-corrigido-falha-de-seguranca-no-ios-que-poderia-causar-ataque-sofisticado.shtml",
+        "published": "2026-12-24T13:12:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Mello agradece a apoiador que sugere sua candidatura a prefeito de SP em 2028",
+        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/mello-agradece-a-apoiador-que-sugere-sua-candidatura-a-prefeito-de-sp-em-2028.shtml",
+        "published": "2026-12-24T13:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Incentivo de R$ 5,2 bilhões a data centers deve ficar na promessa",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/incentivo-de-r-52-bilhoes-a-data-centers-deve-ficar-na-promessa.shtml",
+        "published": "2026-12-24T12:24:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Lula publica decreto com novo valor do salário mínimo, de R$ 1.743 em 2027; veja o que muda",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-o-que-muda-com-o-novo-salario-minimo-de-r-1743-em-2027.shtml",
+        "published": "2026-12-24T11:56:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Deputada ligada à Igreja Católica e aliada de Flávio assume PP Mulher em SP",
+        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/deputada-ligada-a-igreja-catolica-e-aliada-de-flavio-assume-pp-mulher-em-sp.shtml",
+        "published": "2026-12-24T11:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "De cerveja com proteína a corante de jenipapo, indústria disputa mercado bilionário de ingredientes",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/de-cerveja-com-proteina-a-corante-de-jenipapo-industria-disputa-mercado-bilionario-de-ingredientes.shtml",
+        "published": "2026-12-24T09:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "STJ julga mais de 2.000 casos de feminicídio e violência contra a mulher em 2026",
+        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/stj-julga-mais-de-2000-casos-de-feminicidio-e-violencia-contra-a-mulher-em-2026.shtml",
+        "published": "2026-12-24T09:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Trabalhadores podem sacar R$ 263 mi do abono do PIS/Pasep até dia 30; veja quem tem direito",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trabalhadores-podem-sacar-r-263-mi-do-abono-do-pispasep-ate-dia-30-veja-quem-tem-direito.shtml",
+        "published": "2026-12-24T07:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Por dentro da relação de Elon Musk com Jensen Huang",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/por-dentro-da-relacao-de-elon-musk-com-jensen-huang.shtml",
+        "published": "2026-12-24T07:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Quem é Jack Rocha, anunciada por Lula como futura ministra da Igualdade Racial",
+        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/quem-e-jack-rocha-anunciada-por-lula-como-futura-ministra-da-igualdade-racial.shtml",
+        "published": "2026-12-24T07:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Receita Federal e comitê gestor confirmam adiamento da reforma tributária para março de 2027",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-e-comite-gestor-confirmam-adiamento-da-reforma-tributaria-para-marco-de-2027.shtml",
+        "published": "2026-12-24T02:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "PEC do ajuste fiscal uniformiza regras para reduzir judicialização indevida do BPC",
+        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-fiscal-uniformiza-regras-para-reduzir-judicializacao-indevida-do-bpc.shtml",
+        "published": "2026-12-24T02:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Indultos mudaram de perfil ao longo dos anos e beneficiaram policiais e ex-senador sob Bolsonaro",
+        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/indultos-mudaram-de-perfil-ao-longo-dos-anos-e-beneficiaram-policiais-e-ex-senador-sob-bolsonaro.shtml",
+        "published": "2026-12-24T02:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Datafolha: maioria crê que Lula cumprirá parte das promessas de campanha",
+        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-maioria-cre-que-lula-cumprira-parte-das-promessas-de-campanha.shtml",
+        "published": "2026-12-24T02:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Datafolha: Expectativa negativa para o governo Lula 4 é recorde",
+        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-expectativa-negativa-para-o-governo-lula-4-e-recorde.shtml",
+        "published": "2026-12-24T02:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "Datafolha: 89% querem prioridade máxima ou alta no social, e 75% na economia",
+        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-89-querem-prioridade-maxima-ou-alta-no-social-e-75-na-economia.shtml",
+        "published": "2026-12-24T02:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
+      {
+        "title": "MST se reúne com Lula e pede saída de ministra do Desenvolvimento Agrário",
+        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/mst-se-reune-com-lula-e-pede-saida-de-ministra-do-desenvolvimento-agrario.shtml",
+        "published": "2026-12-24T02:00:00+00:00",
+        "feed": "feeds.folha.uol.com.br"
+      },
       {
         "title": "Governo da Austrália tira sites do ar até o Ano Novo por temor de ataques cibernéticos",
         "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/governo-da-australia-tira-sites-do-ar-ate-o-ano-novo-por-temor-de-ataques-ciberneticos.shtml",
@@ -661,355 +799,59 @@
         "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/jorge-viana-deve-assumir-meio-ambiente-de-lula-4-apos-reacao-de-artistas-pro-marina.shtml",
         "published": "2026-12-24T00:38:00+00:00",
         "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Meu filho tem direito a herdar um futuro habitável",
-        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/conrado-hubner-mendes/2026/12/meu-filho-tem-direito-a-herdar-um-futuro-habitavel.shtml",
-        "published": "2026-12-24T00:34:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Governo do DF vê incoerência do PT ao votar contra acordo do BRB na Câmara Distrital",
-        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-do-df-ve-incoerencia-do-pt-ao-votar-contra-acordo-do-brb-na-camara-distrital.shtml",
-        "published": "2026-12-24T00:03:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Aneel mantém bandeira verde para contas de luz em janeiro",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/aneel-mantem-bandeira-verde-para-contas-de-luz-em-janeiro.shtml",
-        "published": "2026-12-24T00:00:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "EUA e China concordam em prorrogar trégua comercial por seis meses, diz secretário do Tesouro americano",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/eua-e-china-concordam-em-prorrogar-tregua-comercial-por-seis-meses-diz-bessent.shtml",
-        "published": "2026-12-23T23:45:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Petrobras volta à energia eólica com usina de R$ 1,2 bilhão na Bahia",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/petrobras-volta-a-energia-eolica-com-usina-de-r-12-bilhao-na-bahia.shtml",
-        "published": "2026-12-23T23:29:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "2026 foi um ano de extremos",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/martinwolf/2026/12/2026-foi-um-ano-de-extremos.shtml",
-        "published": "2026-12-23T23:20:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Gonet pede que procuradoria analise queixa da Conib sobre show de Waters na posse de Lula",
-        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/gonet-pede-que-procuradoria-analise-queixa-da-conib-sobre-show-de-waters-na-posse-de-lula.shtml",
-        "published": "2026-12-23T23:16:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "CEO da OpenAI propõe criação de agência federal nos EUA para limitar IA",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/ceo-da-openai-propoe-criacao-de-agencia-federal-nos-eua-para-limitar-ia.shtml",
-        "published": "2026-12-23T22:53:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Lula regulamenta licença-paternidade estendida e INSS libera benefício em 2027; veja como pedir",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-regulamenta-licenca-paternidade-estendida-e-inss-libera-beneficio-em-2027-veja-como-pedir.shtml",
-        "published": "2026-12-23T22:18:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Consumidores europeus se revoltam contra 'lixo de IA' que invade lojas no Natal",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/consumidores-se-revoltam-contra-lixo-de-ia-que-invade-lojas-no-natal.shtml",
-        "published": "2026-12-23T22:02:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Câmara do DF aprova projeto que viabiliza acordo para socorrer BRB",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/camara-do-df-aprova-projeto-que-viabiliza-acordo-para-socorrer-brb-em-primeiro-turno.shtml",
-        "published": "2026-12-23T21:41:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Escreventes cobram nova escala, e SP pode ficar sem casamentos aos sábados",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/escreventes-cobram-nova-escala-e-sp-pode-ficar-sem-casamentos-aos-sabados.shtml",
-        "published": "2026-12-23T21:35:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Nissan recorre às rivais Toyota e Honda na luta pela sobrevivência",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/nissan-recorre-as-rivais-toyota-e-honda-na-luta-pela-sobrevivencia.shtml",
-        "published": "2026-12-23T21:22:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Nunes escolhe reitor da Universidade Zumbi dos Palmares para Cultura após crise do Natal",
-        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/nunes-escolhe-reitor-da-universidade-zumbi-dos-palmares-para-cultura-apos-crise-do-natal.shtml",
-        "published": "2026-12-23T21:08:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Você sabe quanto realmente custa cada uma de suas escolhas financeiras?",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/voce-sabe-quanto-realmente-custa-cada-uma-de-suas-escolhas-financeiras.shtml",
-        "published": "2026-12-23T21:00:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Camilo Santana conquistou Lula com vitórias eleitorais e desagradou PT com pragmatismo",
-        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/camilo-santana-conquistou-lula-com-vitorias-eleitorais-e-desagradou-pt-com-pragmatismo.shtml",
-        "published": "2026-12-23T20:43:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Novas ferramentas de invasão com IA ampliam ataques cibernéticos",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/novas-ferramentas-de-invasao-com-ia-ampliam-ataques-ciberneticos.shtml",
-        "published": "2026-12-23T20:35:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Incerteza fiscal e inflação acima da meta tornam persistentes choques que deveriam passar",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/solange-srour/2026/12/incerteza-fiscal-e-inflacao-acima-da-meta-tornam-persistentes-choques-que-deveriam-passar.shtml",
-        "published": "2026-12-23T20:27:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Aécio diz que ida de economistas 'tucanos' para Fazenda mostra que Lula acordou para questão fiscal",
-        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/aecio-diz-que-ida-de-economistas-tucanos-para-fazenda-mostra-que-lula-acordou-para-questao-fiscal.shtml",
-        "published": "2026-12-23T20:11:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Wall Street prevê queda no preço do petróleo em 2027 com volta de exportações do Oriente Médio",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/wall-street-preve-queda-no-preco-do-petroleo-em-2027-com-volta-de-exportacoes-do-oriente-medio.shtml",
-        "published": "2026-12-23T20:10:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Operários que protestaram em obra da BYD encerram contratos e voltam à China",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/operarios-que-protestaram-em-obra-da-byd-encerram-contratos-e-voltam-para-china.shtml",
-        "published": "2026-12-23T19:52:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "O mistério sobre quem faz o quê na Fazenda de Trabuco e na relação com o Congresso",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/o-misterio-sobre-quem-faz-o-que-na-fazenda-de-trabuco-e-na-relacao-com-o-congresso.shtml",
-        "published": "2026-12-23T19:40:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Suspeito de planejar ataques guardava explosivos de antigo emprego, mas é inocente, diz a mãe",
-        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/suspeito-de-planejar-ataques-guardava-explosivos-de-antigo-emprego-mas-e-inocente-diz-a-mae.shtml",
-        "published": "2026-12-23T19:40:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Lula confirma Camilo, Gleisi e mais 8 e deve ter recorde de ministérios no 4º mandato",
-        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-camilo-santana-na-casa-civil-gleisi-no-desenvolvimento-social-e-mais-8-ministros.shtml",
-        "published": "2026-12-23T19:32:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Tarcísio sai em defesa de Deltan e diz que 'não existe razão' para ex-procurador não assumir mandato",
-        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tarcisio-sai-em-defesa-de-deltan-e-diz-que-nao-existe-razao-para-ex-procurador-nao-assumir-mandato.shtml",
-        "published": "2026-12-23T19:27:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Mendonça manda soltar ex-diretor do INSS e dirigente da Conafer presos há mais de um ano",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/mendonca-manda-soltar-ex-diretor-do-inss-e-dirigente-da-conafer-presos-ha-mais-de-um-ano.shtml",
-        "published": "2026-12-23T18:46:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "PT resgata figuras históricas do partido e chama para posse de Lula em clipe de fim de ano",
-        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/pt-resgata-figuras-historicas-do-partido-e-chama-para-posse-de-lula-em-clipe-de-fim-de-ano.shtml",
-        "published": "2026-12-23T18:33:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Quando os chefes que exigem o retorno ao escritório não querem voltar",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/quando-os-chefes-que-exigem-o-retorno-ao-escritorio-nao-querem-voltar.shtml",
-        "published": "2026-12-23T18:30:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "PF investiga conversas de aliado de Hugo Motta com ex-presidente do INSS acusado de desvios",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pf-investiga-conversas-de-aliado-de-hugo-motta-com-ex-presidente-do-inss-acusado-de-desvios.shtml",
-        "published": "2026-12-23T18:22:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Governo Lula publica indulto de Natal com restrição a Bolsonaro, 8/1 e integrantes de facções",
-        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/governo-publica-indulto-de-natal-com-restricao-a-bolsonaro-81-e-integrantes-de-faccoes.shtml",
-        "published": "2026-12-23T18:22:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Wellington Dias deixará Ministério do Desenvolvimento Social e assumirá liderança do governo no Senado",
-        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/wellington-dias-deixara-ministerio-do-desenvolvimento-social-e-assumira-lideranca-do-governo-no-senado.shtml",
-        "published": "2026-12-23T18:06:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Brinquedos com IA ganham espaço na China apesar de riscos à segurança",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/brinquedos-com-ia-ganham-espaco-na-china-apesar-de-riscos-a-seguranca.shtml",
-        "published": "2026-12-23T18:00:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Shopping centers montam quebra-cabeça para organizar equipes no primeiro Natal sem escala 6x1",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/shopping-centers-montam-quebra-cabeca-para-organizar-equipes-no-primeiro-natal-sem-escala-6x1.shtml",
-        "published": "2026-12-23T17:48:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "As fábricas que estão construindo a nova ordem mundial da China",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/as-fabricas-que-estao-construindo-a-nova-ordem-mundial-da-china.shtml",
-        "published": "2026-12-23T17:45:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Eneva fecha acordo com PDVSA para explorar petróleo na Venezuela",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/eneva-fecha-acordo-com-pdvsa-para-explorar-petroleo-na-venezuela.shtml",
-        "published": "2026-12-23T17:32:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Lula anuncia Rui Costa como novo ministro de Minas e Energia",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-anuncia-rui-costa-como-novo-ministro-de-minas-e-energia.shtml",
-        "published": "2026-12-23T17:08:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Quantos empresários a sua empresa já formou?",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/natalia-beauty/2026/12/quantos-empresarios-a-sua-empresa-ja-formou.shtml",
-        "published": "2026-12-23T16:40:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Centenária Leão rejeita disputa com café e quer ampliar ocasiões de consumo de chá no Brasil",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/centenaria-leao-rejeita-disputa-com-cafe-e-quer-ampliar-ocasioes-de-consumo-de-cha-no-brasil.shtml",
-        "published": "2026-12-23T15:53:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Paulo Guedes é indiciado pela PF em investigação sobre fraudes em criptomoedas",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/paulo-guedes-e-indiciado-pela-pf-em-investigacao-sobre-fraudes-em-criptomoedas.shtml",
-        "published": "2026-12-23T15:51:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Licença-paternidade aumenta pela 1ª vez em 40 anos, mas Brasil está longe de países com igualdade entre homens e mulheres",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/licenca-paternidade-aumenta-pela-1a-vez-em-40-anos-mas-brasil-esta-longe-de-paises-com-igualdade-entre-homens-e-mulheres.shtml",
-        "published": "2026-12-23T15:42:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Documentos de poupanças de escravizados serão digitalizados pelo Arquivo Nacional",
-        "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/documentos-de-poupancas-de-escravizados-serao-digitalizados-pelo-arquivo-nacional.shtml",
-        "published": "2026-12-23T15:35:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Marina propõe 'SUS do Clima' para lidar com emergência na área",
-        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/marina-propoe-sus-do-clima-para-lidar-com-emergencia-na-area.shtml",
-        "published": "2026-12-23T14:38:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Datafolha: Lula 3 tem a pior avaliação de fim de seus mandatos",
-        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-lula-3-tem-a-pior-avaliacao-de-fim-de-seus-mandatos.shtml",
-        "published": "2026-12-23T13:21:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Datafolha: Brasil está pior após Lula 3 para 39% e melhor para 36%",
-        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/10/datafolha-brasil-esta-pior-apos-lula-3-para-39-e-melhor-para-36.shtml",
-        "published": "2026-12-23T13:20:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Grupo suspeito de planejar atentados em Brasília rejeitava políticos de todos os partidos",
-        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/policia-faz-operacao-contra-grupo-suspeito-de-planejar-ataques-na-posse-de-lula.shtml",
-        "published": "2026-12-23T12:01:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Ataques a escolas têm autores cada vez mais jovens, aponta pesquisa do Ministério da Justiça",
-        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ataques-a-escolas-tem-autores-cada-vez-mais-jovens-aponta-pesquisa-do-ministerio-da-justica.shtml",
-        "published": "2026-12-23T09:00:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Podcast discute perfil da Esplanada de Lula 4 e demora para anunciar novos ministros",
-        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/podcasts/2026/12/podcast-discute-perfil-da-esplanada-de-lula-4-e-demora-para-anunciar-novos-ministros.shtml",
-        "published": "2026-12-23T08:00:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
-      },
-      {
-        "title": "Moro une pastas de agricultura e ambiente, atrai centrão e terá base ampla na Assembleia",
-        "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moro-une-pastas-de-agricultura-e-ambiente-atrai-centrao-e-tera-base-ampla-na-assembleia.shtml",
-        "published": "2026-12-23T07:00:00+00:00",
-        "feed": "feeds.folha.uol.com.br"
       }
     ],
     "_stale_regions": []
   },
   "disasters": {
     "quakes": {
-      "last_24h_count": 7,
+      "last_24h_count": 6,
       "top": [
         {
-          "at": "2026-12-24T07:23:00+09:00",
-          "place": "岩手県沖",
-          "place_en": "Off the Coast of Iwate Prefecture",
-          "mag": "3.6",
-          "max_shindo": "1",
+          "at": "2026-12-25T08:00:00+09:00",
+          "place": "神奈川県東部",
+          "place_en": "Eastern Kanagawa Prefecture",
+          "mag": "4.3",
+          "max_shindo": "3",
           "title": "震源・震度情報"
         },
         {
-          "at": "2026-12-24T07:10:00+09:00",
-          "place": "神奈川県東部",
-          "place_en": "Eastern Kanagawa Prefecture",
+          "at": "2026-12-25T06:25:00+09:00",
+          "place": "茨城県南部",
+          "place_en": "Southern Ibaraki Prefecture",
+          "mag": "3.5",
+          "max_shindo": "2",
+          "title": "震源・震度情報"
+        },
+        {
+          "at": "2026-12-24T13:06:00+09:00",
+          "place": "千葉県南東沖",
+          "place_en": "Off the southeast Coast of Chiba Prefecture",
+          "mag": "4.9",
+          "max_shindo": "2",
+          "title": "震源・震度情報"
+        },
+        {
+          "at": "2026-12-24T10:55:00+09:00",
+          "place": "愛媛県南予",
+          "place_en": "Nanyo,  Ehime Prefecture",
+          "mag": "4.0",
+          "max_shindo": "2",
+          "title": "震源・震度情報"
+        },
+        {
+          "at": "2026-12-24T19:45:00+09:00",
+          "place": "宮城県沖",
+          "place_en": "Off the Coast of Miyagi Prefecture",
           "mag": "3.5",
           "max_shindo": "1",
           "title": "震源・震度情報"
         },
         {
-          "at": "2026-12-24T06:50:00+09:00",
-          "place": "熊本県熊本地方",
-          "place_en": "Kumamoto Region, Kumamoto Prefecture",
-          "mag": "2.8",
-          "max_shindo": "1",
-          "title": "震源・震度情報"
-        },
-        {
-          "at": "2026-12-24T00:11:00+09:00",
-          "place": "茨城県沖",
-          "place_en": "Off the Coast of Ibaraki Prefecture",
-          "mag": "3.0",
-          "max_shindo": "1",
-          "title": "震源・震度情報"
-        },
-        {
-          "at": "2026-12-23T22:03:00+09:00",
-          "place": "トカラ列島近海",
-          "place_en": "Adjacent Sea of Tokara Islands",
-          "mag": "2.0",
-          "max_shindo": "1",
-          "title": "震源・震度情報"
-        },
-        {
-          "at": "2026-12-23T22:01:00+09:00",
-          "place": "トカラ列島近海",
-          "place_en": "Adjacent Sea of Tokara Islands",
-          "mag": "2.2",
-          "max_shindo": "1",
-          "title": "震源・震度情報"
-        },
-        {
-          "at": "2026-12-23T21:27:00+09:00",
-          "place": "福島県会津",
-          "place_en": "Aizu,  Fukushima Prefecture",
-          "mag": "1.8",
+          "at": "2026-12-24T10:45:00+09:00",
+          "place": "宮城県沖",
+          "place_en": "Off the Coast of Miyagi Prefecture",
+          "mag": "3.8",
           "max_shindo": "1",
           "title": "震源・震度情報"
         }
